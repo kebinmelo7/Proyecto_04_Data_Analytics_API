@@ -1,4 +1,4 @@
-const API_URL = "http://127.0.0.1:8000";
+const API_URL = "https://proyecto-04-data-analytics-api.onrender.com";
 
 window.onload = function () {
     const token = localStorage.getItem("token");
